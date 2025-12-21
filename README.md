@@ -11,10 +11,10 @@
 
 **spotDL** finds songs from Spotify playlists on YouTube and downloads them - along with album art, lyrics and metadata.
 
-[![MIT License](https://img.shields.io/github/license/spotdl/spotify-downloader?color=44CC11&style=flat-square)](https://github.com/spotDL/spotify-downloader/blob/master/LICENSE)
+[![MIT License](https://img.shields.io/github/license/mbilbao/spotify-downloader?color=44CC11&style=flat-square)](https://github.com/mbilbao/spotify-downloader/blob/master/LICENSE)
 [![PyPI version](https://img.shields.io/pypi/pyversions/spotDL?color=%2344CC11&style=flat-square)](https://pypi.org/project/spotdl/)
 [![PyPi downloads](https://img.shields.io/pypi/dw/spotDL?label=downloads@pypi&color=344CC11&style=flat-square)](https://pypi.org/project/spotdl/)
-![Contributors](https://img.shields.io/github/contributors/spotDL/spotify-downloader?style=flat-square)
+![Contributors](https://img.shields.io/github/contributors/mbilbao/spotify-downloader?style=flat-square)
 [![Discord](https://img.shields.io/discord/771628785447337985?label=discord&logo=discord&style=flat-square)](https://discord.gg/xCa23pwJWY)
 
 > spotDL: The fastest, easiest and most accurate command-line music downloader.
@@ -63,7 +63,7 @@ Refer to our [Installation Guide](docs/installation.md) for more details.
   - Build from source
 
     ```bash
-    git clone https://github.com/spotDL/spotify-downloader && cd spotify-downloader
+    git clone https://github.com/mbilbao/spotify-downloader && cd spotify-downloader
     pip install uv
     uv sync
     uv run scripts/build.py
@@ -156,7 +156,7 @@ resources around contributing along with a guide on how to set up a development 
 
 ### Join our amazing community as a code contributor
 
-<a href="https://github.com/spotDL/spotify-downloader/graphs/contributors">
+<a href="https://github.com/mbilbao/spotify-downloader/graphs/contributors">
   <img class="dark-light" src="https://contrib.rocks/image?repo=spotDL/spotify-downloader&anon=0&columns=25&max=100&r=true" />
 </a>
 

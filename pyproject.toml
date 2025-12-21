@@ -52,8 +52,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/spotDL/spotify-downloader/"
-Repository = "https://github.com/spotDL/spotify-downloader.git"
+Homepage = "https://github.com/mbilbao/spotify-downloader/"
+Repository = "https://github.com/mbilbao/spotify-downloader.git"
 Documentation = "https://spotdl.rtfd.io/en/latest/"
 
 [project.scripts]
